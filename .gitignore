@@ -3,3 +3,31 @@ secrets.env
 *.key
 *.pem
 .env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+*.log
+
+# Node
+node_modules/
+dist/
+build/
+
+# Data
+*.csv
+*.xlsx
+
+# Temporary/Scratch Scripts
+check_*.py
+reproduce_*.py
+debug_*.py
+verify_*.py
+investigate_*.py
+test_*.py
+fix_*.py
+apply_migration.py
+backfill_spy.py
+analyze_duplicates.py

@@ -1,0 +1,18 @@
+{
+  "info_sources": [
+    "蔡森",
+    "DaveKeller",
+    "自研",
+    "Tom Bowley",
+    "Trading Edge"
+  ],
+  "portfolios": [
+    "Trading",
+    "Investing"
+  ],
+  "cash": {
+    "total_cash": 139608.0,
+    "investing_cash": 32729.0,
+    "updated_at": "2025-11-20"
+  }
+}
